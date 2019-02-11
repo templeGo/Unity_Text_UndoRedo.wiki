@@ -1,4 +1,7 @@
 # UnityのInputFieldでUndoRedoを実装
+
+***
+
 ### 基本となるscript
 Asset>Script>UIController.cs
 
@@ -22,6 +25,8 @@ stackに格納する場所
 ``` C#
 new Command(() => { m_InputField.text = oldText; }, () => { m_InputField.text = lastText; });
  ```
+
+***
 
 ### 使い方
 LeftControl + ZでUndo
