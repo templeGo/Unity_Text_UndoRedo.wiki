@@ -1,7 +1,4 @@
 # UnityのInputFieldでUndoRedoを実装
-
-***
-
 ### 基本となるscript
 Asset>Script>UIController.cs
 
@@ -18,6 +15,9 @@ Stackに格納するクラス
 Asset>Script>StackController.cs
 
 stackに格納する場所
+
+***
+
 ### コマンドパターンを採用
 テキストを更新する処理を保存していく
 
